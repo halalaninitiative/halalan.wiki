@@ -1,5 +1,3 @@
-Using Git
-
 # Introduction #
 
 This will serve as a guide for the Halalan development model and workflow.
