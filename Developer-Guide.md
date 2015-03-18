@@ -1,3 +1,5 @@
+Using Git
+
 # Introduction #
 
 This will serve as a guide for the Halalan development model and workflow.
@@ -82,3 +84,9 @@ Run the following command every 50 or so commits to optimize and re-pack your lo
 ```
 git gc --prune=today --aggressive
 ```
+
+## Comparing two repositories ##
+
+    git remote add -f b path/to/repo_b.git
+    git diff master remotes/b/master
+    git remote rm b
